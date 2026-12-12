@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notebook vs PC de Mesa BBB &amp; Upgrade Gamer 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080b11;
+      --bg-grid: rgba(148, 163, 184, 0.045);
+      --surface: #0f141f;
+      --surface-2: #151c2b;
+      --surface-3: #1b2436;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --dim: #64748b;
+      --cyan: #38bdf8;
+      --cyan-soft: rgba(56, 189, 248, 0.12);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.12);
+      --rose: #f43f5e;
+      --rose-soft: rgba(244, 63, 94, 0.12);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-sans: 'Inter', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -15%, rgba(16, 185, 129, 0.12), transparent 60%),
+        radial-gradient(ellipse 60% 40% at 90% 10%, rgba(56, 189, 248, 0.09), transparent 55%),
+        linear-gradient(var(--bg-grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: min(1240px, 92vw);
+      margin: 0 auto;
+    }
+
+    /* Top Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 11, 17, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 12px var(--emerald);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      background: var(--surface-2);
+      border-color: var(--border);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 48px 0 32px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--cyan);
+      background: var(--cyan-soft);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.2vw, 3.2rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      max-width: 860px;
+      margin-bottom: 14px;
+    }
+
+    h1 span.accent {
+      background: linear-gradient(90deg, var(--amber), var(--emerald));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      color: var(--muted);
+      max-width: 720px;
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .detected-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+    }
+
+    .detected-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .detected-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--dim);
+    }
+
+    .detected-value {
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Section Header */
+    section {
+      padding: 36px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .section-tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--emerald);
+      margin-bottom: 4px;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.92rem;
+      max-width: 560px;
+    }
+
+    /* 3-Card Showcase */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 960px) {
+      .showcase-grid { grid-template-columns: 1fr; }
+    }
+
+    .setup-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .setup-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .setup-card.featured {
+      border-color: rgba(16, 185, 129, 0.42);
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.15), 0 20px 44px rgba(0, 0, 0, 0.5);
+    }
+
+    .card-media {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0b0f17;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .setup-card:hover .card-media img {
+      transform: scale(1.03);
+    }
+
+    .pill-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      letter-spacing: 0.03em;
+    }
+
+    .pill-cyan { background: rgba(8, 47, 73, 0.85); color: var(--cyan); border: 1px solid rgba(56, 189, 248, 0.4); }
+    .pill-amber { background: rgba(69, 26, 3, 0.85); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.4); }
+    .pill-emerald { background: rgba(6, 78, 59, 0.88); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.5); }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .card-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      font-weight: 700;
+    }
+
+    .card-price {
+      font-family: var(--font-mono);
+      font-size: 1.08rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .spec-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+      padding-bottom: 5px;
+    }
+
+    .spec-list strong {
+      color: var(--text);
+      font-weight: 600;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+    }
+
+    .card-verdict {
+      font-size: 0.84rem;
+      color: var(--muted);
+      background: var(--surface-2);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      border-left: 3px solid var(--border-strong);
+      margin-top: auto;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.16s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn:hover {
+      background: var(--surface-3);
+      border-color: var(--text);
+    }
+
+    .btn-emerald {
+      background: var(--emerald);
+      color: #04130d;
+      border-color: var(--emerald);
+    }
+
+    .btn-emerald:hover {
+      background: #34d399;
+      border-color: #34d399;
+    }
+
+    .btn-amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    .btn-amber:hover {
+      background: rgba(245, 158, 11, 0.22);
+    }
+
+    /* Configurator Layout */
+    .presets-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .preset-btn {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .preset-btn:hover {
+      color: var(--text);
+      border-color: var(--cyan);
+    }
+
+    .preset-btn.active {
+      background: var(--emerald-soft);
+      color: #34d399;
+      border-color: var(--emerald);
+    }
+
+    .config-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 980px) {
+      .config-grid { grid-template-columns: 1fr; }
+    }
+
+    .controls-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .control-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .control-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+
+    .control-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .control-hint {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--dim);
+    }
+
+    .option-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+    }
+
+    .opt-card {
+      text-align: left;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      cursor: pointer;
+      color: var(--text);
+      transition: all 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .opt-card:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-3);
+    }
+
+    .opt-card.selected {
+      border-color: var(--emerald);
+      background: rgba(16, 185, 129, 0.1);
+      box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.35);
+    }
+
+    .opt-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .opt-name {
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+
+    .opt-price {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--emerald);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .opt-sub {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Sticky Summary */
+    .summary-panel {
+      position: sticky;
+      top: 76px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .summary-visual {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0b0f17;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .summary-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gpu-thumb {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      width: 128px;
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+      border: 1px solid rgba(16, 185, 129, 0.6);
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.7);
+      display: none;
+    }
+
+    .gpu-thumb.visible { display: block; }
+
+    .summary-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .total-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .total-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .total-value {
+      font-family: var(--font-mono);
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--emerald);
+      line-height: 1.1;
+    }
+
+    .total-delta {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .metric-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .metric-num {
+      font-family: var(--font-mono);
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .metric-lbl {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .alerts-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .alert-item {
+      font-size: 0.82rem;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid;
+      line-height: 1.45;
+    }
+
+    .alert-error { background: var(--rose-soft); border-color: rgba(244, 63, 94, 0.45); color: #fda4af; }
+    .alert-warn { background: var(--amber-soft); border-color: rgba(245, 158, 11, 0.45); color: #fcd34d; }
+    .alert-ok { background: var(--emerald-soft); border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7; }
+
+    /* Benchmarks */
+    .bench-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .bench-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .bench-legend {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 6px;
+    }
+
+    .game-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .game-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .game-title {
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .game-note {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--dim);
+    }
+
+    .bar-track {
+      height: 26px;
+      background: var(--surface-2);
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 6px;
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      align-items: center;
+      padding-left: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+      min-width: 68px;
+    }
+
+    .bar-notebook { background: linear-gradient(90deg, #0284c7, #38bdf8); color: #04131c; }
+    .bar-build { background: linear-gradient(90deg, #059669, #34d399); color: #03170e; }
+    .bar-build.low { background: linear-gradient(90deg, #b45309, #f59e0b); color: #1f0e02; }
+    .bar-build.dead { background: linear-gradient(90deg, #be123c, #f43f5e); color: #fff; }
+
+    /* Bottlenecks 2-layer cards */
+    .bottleneck-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .bn-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bn-tag {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      width: fit-content;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .bn-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .bn-tech {
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    .bn-simple {
+      font-size: 0.83rem;
+      color: var(--muted);
+      border-top: 1px dashed var(--border);
+      padding-top: 8px;
+      margin-top: auto;
+    }
+
+    /* Parts Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--dim);
+      background: var(--surface-2);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .price-cell {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--emerald);
+      white-space: nowrap;
+    }
+
+    .shop-links {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .shop-links a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--cyan);
+      text-decoration: none;
+      background: var(--cyan-soft);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .shop-links a:hover {
+      background: rgba(56, 189, 248, 0.25);
+      color: #fff;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--emerald);
+      color: #03170e;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 12px 18px;
+      border-radius: 10px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      padding: 28px 0 48px;
+      color: var(--dim);
+      font-size: 0.8rem;
+      font-family: var(--font-mono);
+      border-top: 1px solid var(--border);
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>PC BBB &amp; Upgrade Lab · 2026</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#vitrine">Comparativo Visual</a>
+        <a href="#simulador">Simulador Ao Vivo</a>
+        <a href="#benchmarks">FPS Jogos Atuais</a>
+        <a href="#gargalos">Gargalos</a>
+        <a href="#lista">Lista de Peças</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-eyebrow">DIAGNÓSTICO REAL DO NOTEBOOK · MERCADO BR (PIX 2026)</div>
+      <h1>Do seu Notebook para um <span class="accent">PC de Mesa BBB</span> — e o upgrade certo p/ jogos atuais.</h1>
+      <p class="hero-sub">
+        Comparativo direto baseado no hardware real detectado na sua máquina. Simule combinações de CPU, GPU e SSD em tempo real, veja o ganho de FPS em jogos AAA e evite pegadinhas de compra.
+      </p>
+
+      <div class="detected-bar" aria-label="Hardware atual detectado no notebook">
+        <div class="detected-item">
+          <span class="detected-label">Modelo Atual</span>
+          <span class="detected-value">Positivo R732512AI-15</span>
+        </div>
+        <div class="detected-item">
+          <span class="detected-label">Processador</span>
+          <span class="detected-value">Ryzen 7 5825U (8C/16T · 15W)</span>
+        </div>
+        <div class="detected-item">
+          <span class="detected-label">Gráfico</span>
+          <span class="detected-value">Vega 8 Integrada (512 MB)</span>
+        </div>
+        <div class="detected-item">
+          <span class="detected-label">Memória</span>
+          <span class="detected-value">32 GB DDR4-3200 (2×16)</span>
+        </div>
+        <div class="detected-item">
+          <span class="detected-label">SSD / Tela</span>
+          <span class="detected-value">NVMe 512 GB · 1080p 120 Hz</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Setups Visual Showcase -->
+    <section id="vitrine">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">01 · Vitrine Comparativa</div>
+          <h2>Os 3 Cenários Lado a Lado</h2>
+        </div>
+        <p class="section-desc">Compare seu notebook atual com o desktop equivalente mais barato e com a máquina pronta para jogos pesados em Full HD 120 Hz.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <!-- Card 1: Notebook -->
+        <article class="setup-card">
+          <div class="card-media">
+            <img src="assets/notebook-atual.jpg" alt="Notebook atual Positivo com AMD Ryzen 7 5825U" />
+            <span class="pill-badge pill-cyan">BASELINE ATUAL</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3 class="card-title">Seu Notebook</h3>
+              <span class="card-price" style="color: var(--cyan);">Já possui</span>
+            </div>
+            <ul class="spec-list">
+              <li><span>CPU</span><strong>Ryzen 7 5825U (15W)</strong></li>
+              <li><span>GPU</span><strong>Radeon Vega 8 (iGPU)</strong></li>
+              <li><span>RAM</span><strong>32 GB DDR4-3200</strong></li>
+              <li><span>SSD</span><strong>512 GB NVMe</strong></li>
+              <li><span>Upgrade de GPU</span><strong>Não suporta</strong></li>
+            </ul>
+            <div class="card-verdict" style="border-left-color: var(--cyan);">
+              Excelente p/ dev, QA, Docker e multitarefa. Trava em jogos AAA atuais por falta de GPU dedicada e limite térmico de 15W.
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Desktop BBB -->
+        <article class="setup-card">
+          <div class="card-media">
+            <img src="assets/desktop-bbb.jpg" alt="PC de mesa BBB equivalente com gabinete mesh e vídeo integrado" />
+            <span class="pill-badge pill-amber">BBB EQUIVALENTE</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3 class="card-title">Desktop BBB (5700G)</h3>
+              <span class="card-price" style="color: var(--amber);">~R$ 3.240</span>
+            </div>
+            <ul class="spec-list">
+              <li><span>CPU</span><strong>Ryzen 7 5700G (65W)</strong></li>
+              <li><span>GPU</span><strong>Radeon Vega 8 (iGPU)</strong></li>
+              <li><span>RAM</span><strong>32 GB DDR4-3200</strong></li>
+              <li><span>SSD</span><strong>500 GB NVMe PCIe 4.0</strong></li>
+              <li><span>Fonte / Base</span><strong>650W 80+ · B550M · Mesh</strong></li>
+            </ul>
+            <div class="card-verdict" style="border-left-color: var(--amber);">
+              Irmão gêmeo de mesa do seu notebook, porém ~35% mais rápido sob carga sustentada e já pronto com fonte 650W para GPU futura.
+            </div>
+            <button class="btn btn-amber" onclick="applyPreset('bbb_eq')">Carregar no Simulador</button>
+          </div>
+        </article>
+
+        <!-- Card 3: Desktop Gamer 2026 -->
+        <article class="setup-card featured">
+          <div class="card-media">
+            <img src="assets/desktop-gamer.jpg" alt="PC Gamer 2026 com placa de vídeo dedicada e cooler torre" />
+            <span class="pill-badge pill-emerald">PONTO DOCE JOGOS 2026</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3 class="card-title">Desktop Gamer 2026</h3>
+              <span class="card-price" style="color: var(--emerald);">~R$ 5.880</span>
+            </div>
+            <ul class="spec-list">
+              <li><span>CPU</span><strong>Ryzen 7 5700X + AG400</strong></li>
+              <li><span>GPU</span><strong>RTX 5060 8 GB (GDDR7)</strong></li>
+              <li><span>RAM</span><strong>32 GB DDR4-3200</strong></li>
+              <li><span>SSD</span><strong>1 TB NVMe PCIe 4.0</strong></li>
+              <li><span>Fonte / Base</span><strong>650W 80+ · B550M · Mesh</strong></li>
+            </ul>
+            <div class="card-verdict" style="border-left-color: var(--emerald);">
+              Troca 5700G por 5700X (dobro de Cache L3 + PCIe 4.0), dobra SSD p/ 1 TB e entrega 6x–8x mais FPS em jogos AAA com DLSS 4.
+            </div>
+            <button class="btn btn-emerald" onclick="applyPreset('gamer_sweet')">Carregar no Simulador</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Configurator -->
+    <section id="simulador">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">02 · Simulador Interativo</div>
+          <h2>Monte e Compare em Tempo Real</h2>
+        </div>
+        <p class="section-desc">Escolha um perfil pronto ou misture peças. O painel calcula preço PIX, consumo elétrico, FPS e avisa automaticamente se houver gargalo.</p>
+      </div>
+
+      <div class="presets-row" id="presets-bar">
+        <button class="preset-btn" data-preset="bbb_min" onclick="applyPreset('bbb_min')">BBB Mínimo (~R$ 2.880)</button>
+        <button class="preset-btn" data-preset="bbb_eq" onclick="applyPreset('bbb_eq')">BBB Equivalente (~R$ 3.240)</button>
+        <button class="preset-btn" data-preset="gamer_entry" onclick="applyPreset('gamer_entry')">Gamer BBB RX 7600 (~R$ 4.950)</button>
+        <button class="preset-btn active" data-preset="gamer_sweet" onclick="applyPreset('gamer_sweet')">Ponto Doce RTX 5060 (~R$ 5.880)</button>
+        <button class="preset-btn" data-preset="gamer_vram" onclick="applyPreset('gamer_vram')">16 GB VRAM RX 9060 XT (~R$ 6.950)</button>
+      </div>
+
+      <div class="config-grid">
+        <!-- Left: Controls -->
+        <div class="controls-panel">
+          <div class="control-group">
+            <div class="control-header">
+              <span class="control-title">1. Processador (CPU · Plataforma AM4)</span>
+              <span class="control-hint">Placa-mãe B550M + Fonte 650W + Mesh inclusos</span>
+            </div>
+            <div class="option-grid" id="cpu-options"></div>
+          </div>
+
+          <div class="control-group">
+            <div class="control-header">
+              <span class="control-title">2. Placa de Vídeo (GPU Dedicada)</span>
+              <span class="control-hint">Maior impacto em jogos atuais</span>
+            </div>
+            <div class="option-grid" id="gpu-options"></div>
+          </div>
+
+          <div class="control-group">
+            <div class="control-header">
+              <span class="control-title">3. Armazenamento (SSD NVMe) &amp; Memória RAM</span>
+              <span class="control-hint">Dual Channel 3200 MHz</span>
+            </div>
+            <div class="option-grid" id="ssd-options" style="margin-bottom: 10px;"></div>
+            <div class="option-grid" id="ram-options"></div>
+          </div>
+        </div>
+
+        <!-- Right: Live Summary -->
+        <aside class="summary-panel" aria-live="polite">
+          <div class="summary-visual">
+            <img id="summary-img" src="assets/desktop-gamer.jpg" alt="Prévia visual da configuração selecionada" />
+            <div id="gpu-thumb" class="gpu-thumb visible">
+              <img src="assets/gpu-upgrade.jpg" alt="Placa de vídeo dedicada" />
+            </div>
+          </div>
+          <div class="summary-body">
+            <div class="total-box">
+              <div>
+                <div class="total-label">Total Estimado (PIX BR)</div>
+                <div class="total-value" id="total-price">R$ 5.880</div>
+              </div>
+              <div class="total-delta" id="total-delta">+R$ 2.640 vs BBB Eq.</div>
+            </div>
+
+            <div class="metrics-row">
+              <div class="metric-box">
+                <div class="metric-num" id="metric-gpu-mult" style="color: var(--emerald);">7.4×</div>
+                <div class="metric-lbl">GPU vs Notebook</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-num" id="metric-watts" style="color: var(--cyan);">285 W</div>
+                <div class="metric-lbl">Consumo (Fonte 650W)</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-num" id="metric-tier" style="color: var(--amber);">1080p Ultra</div>
+                <div class="metric-lbl">Alvo Real</div>
+              </div>
+            </div>
+
+            <div class="alerts-stack" id="alerts-stack"></div>
+
+            <button class="btn btn-emerald" onclick="copyBuildSummary()">Copiar Orçamento Formatado</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Benchmarks -->
+    <section id="benchmarks">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">03 · Desempenho Real Estimado</div>
+          <h2>FPS em Jogos Atuais: Notebook vs Sua Build</h2>
+        </div>
+        <div class="bench-controls" id="res-controls">
+          <button class="preset-btn active" data-res="1080p_high" onclick="setResolution('1080p_high')">1080p Alto</button>
+          <button class="preset-btn" data-res="1080p_ultra" onclick="setResolution('1080p_ultra')">1080p Ultra</button>
+          <button class="preset-btn" data-res="1440p_high" onclick="setResolution('1440p_high')">1440p Alto</button>
+        </div>
+      </div>
+
+      <div class="bench-card">
+        <div class="bench-legend">
+          <span><span class="legend-dot" style="background: var(--cyan);"></span>Notebook Atual (Ryzen 7 5825U · Vega 8)</span>
+          <span><span class="legend-dot" style="background: var(--emerald);"></span>Build Selecionada no Simulador (<strong id="bench-build-label">Ryzen 7 5700X + RTX 5060</strong>)</span>
+        </div>
+        <div id="benchmark-bars" style="display: flex; flex-direction: column; gap: 18px;"></div>
+      </div>
+    </section>
+
+    <!-- Bottlenecks -->
+    <section id="gargalos">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">04 · Diagnóstico de Engenharia</div>
+          <h2>Por Que Essas Peças Importam (Sem Marketing)</h2>
+        </div>
+        <p class="section-desc">Explicação em duas camadas: termo técnico exato + tradução prática do impacto real no seu uso.</p>
+      </div>
+
+      <div class="bottleneck-grid">
+        <div class="bn-card">
+          <span class="bn-tag" style="background: var(--rose-soft); color: var(--rose);">Gargalo #1 · Crítico</span>
+          <h3 class="bn-title">iGPU Vega 8 vs GPU Dedicada + VRAM</h3>
+          <p class="bn-tech"><strong>VRAM (Video RAM):</strong> memória dedicada de altíssima largura de banda exclusiva da placa de vídeo (8 GB a 16 GB GDDR6/GDDR7).</p>
+          <p class="bn-simple">Na prática: funciona como a "bancada" onde ficam texturas e sombras. A Vega 8 usa só 512 MB reservados e divide a RAM lenta do sistema — em jogos AAA atuais isso derruba o jogo para ~15–22 FPS.</p>
+        </div>
+
+        <div class="bn-card">
+          <span class="bn-tag" style="background: var(--amber-soft); color: var(--amber);">Pegadinha de Compra</span>
+          <h3 class="bn-title">Cache L3 (16 MB vs 32 MB) &amp; PCIe 4.0</h3>
+          <p class="bn-tech"><strong>Cache L3:</strong> memória ultrarrápida dentro do processador. O 5700G sacrifica metade do cache (16 MB) e cai para PCIe 3.0 para caber o vídeo integrado.</p>
+          <p class="bn-simple">Na prática: se você JÁ vai colocar placa de vídeo dedicada, trocar o 5700G pelo 5700X (32 MB L3 + PCIe 4.0) dá 15–25% mais FPS em jogos pesados de CPU como Path of Exile 2, custando quase o mesmo.</p>
+        </div>
+
+        <div class="bn-card">
+          <span class="bn-tag" style="background: var(--cyan-soft); color: var(--cyan);">Ganho de Desktop</span>
+          <h3 class="bn-title">TDP 15W (Notebook) vs 65W (Mesa)</h3>
+          <p class="bn-tech"><strong>TDP / Thermal Throttling:</strong> limite de energia e dissipação térmica que faz o notebook reduzir clock após poucos minutos de carga intensa.</p>
+          <p class="bn-simple">Na prática: mesmo com especificações parecidas no papel, o PC de mesa com gabinete Mesh e cooler torre mantém clock alto o dia inteiro sem esquentar nem perder desempenho.</p>
+        </div>
+
+        <div class="bn-card">
+          <span class="bn-tag" style="background: var(--emerald-soft); color: var(--emerald);">Blindagem de Futuro</span>
+          <h3 class="bn-title">Fonte 650W Real + SSD 1 TB NVMe</h3>
+          <p class="bn-tech"><strong>Margem elétrica + I/O NVMe:</strong> fonte 80 Plus Bronze (MSI MAG A650BN) com 650W reais suporta qualquer GPU intermediária; NVMe 1 TB evita falta de espaço.</p>
+          <p class="bn-simple">Na prática: economizar R$ 100 em fonte genérica ou ficar em 500 GB sai caro depois. Com 650W você compra o PC hoje sem GPU e espeta uma RTX 5060 ou RX 9060 XT amanhã sem trocar nada.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Parts Table -->
+    <section id="lista">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">05 · Carrinho Técnico</div>
+          <h2>Lista Peça a Peça da Sua Build Atual</h2>
+        </div>
+        <button class="btn btn-emerald" onclick="copyBuildSummary()">Copiar Lista p/ WhatsApp / Notas</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Categoria</th>
+              <th>Peça Selecionada</th>
+              <th>Função / Observação</th>
+              <th>Preço PIX Est.</th>
+              <th>Buscar Preço Hoje</th>
+            </tr>
+          </thead>
+          <tbody id="parts-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span>Hardware detectado via Win32/CIM local · Positivo R732512AI-15 (Ryzen 7 5825U)</span>
+      <span>Preços de referência à vista no PIX (BR · Dez/2026) — sujeitos a variação diária</span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Orçamento copiado para a área de transferência!</div>
+
+  <script>
+    const FIXED_PARTS = {
+      mobo: { name: 'MSI B550M PRO-VDH (ou Gigabyte B550M K)', price: 680, note: 'Chipset B550 · PCIe 4.0 · 4 slots DDR4', query: 'placa mae B550M MSI' },
+      psu:  { name: 'MSI MAG A650BN 650W 80 Plus Bronze', price: 350, note: 'Segura upgrade de GPU dedicada com folga', query: 'fonte MSI MAG A650BN 650W' },
+      case: { name: 'Gabinete Mid-Tower Mesh c/ Fans (Montech/Pichau)', price: 270, note: 'Frente telada p/ alto fluxo de ar', query: 'gabinete gamer mesh mid tower' }
+    };
+
+    const CPUS = [
+      { id: '5600gt', name: 'Ryzen 5 5600GT', sub: '6C/12T · Vega 7 · 16MB L3 · Cooler incluso', price: 830, cooler: 0, hasIgpu: true, pcie3: true, cpuScore: 1.15, watts: 65, query: 'Ryzen 5 5600GT' },
+      { id: '5700g',  name: 'Ryzen 7 5700G',  sub: '8C/16T · Vega 8 · 16MB L3 · Cooler incluso', price: 1190, cooler: 0, hasIgpu: true, pcie3: true, cpuScore: 1.32, watts: 65, query: 'Ryzen 7 5700G' },
+      { id: '5600',   name: 'Ryzen 5 5600',   sub: '6C/12T · Sem vídeo · 32MB L3 · PCIe 4.0', price: 850, cooler: 0, hasIgpu: false, pcie3: false, cpuScore: 1.38, watts: 65, query: 'Ryzen 5 5600' },
+      { id: '5700x',  name: 'Ryzen 7 5700X + AG400', sub: '8C/16T · Sem vídeo · 32MB L3 · Cooler Torre', price: 1120, cooler: 130, hasIgpu: false, pcie3: false, cpuScore: 1.58, watts: 85, query: 'Ryzen 7 5700X' }
+    ];
+
+    const GPUS = [
+      { id: 'none',    name: 'Sem GPU (Vídeo Integrado)', sub: 'Usa Vega do processador · Só jogos leves', price: 0, vram: 0, mult: 1.3, watts: 0, tier: 'Leves / 720p', query: '' },
+      { id: 'rx7600',  name: 'AMD RX 7600 8 GB',          sub: 'Melhor entrada BBB p/ Full HD Alto', price: 1790, vram: 8, mult: 5.4, watts: 165, tier: '1080p Alto', query: 'RX 7600 8GB' },
+      { id: 'rtx4060', name: 'NVIDIA RTX 4060 8 GB',      sub: 'Baixo consumo · DLSS 3 · Ótimo custo-benefício', price: 1990, vram: 8, mult: 5.9, watts: 115, tier: '1080p Alto', query: 'RTX 4060 8GB' },
+      { id: 'rtx5060', name: 'NVIDIA RTX 5060 8 GB',      sub: 'Blackwell GDDR7 · DLSS 4 / Frame Gen (120 Hz)', price: 2320, vram: 8, mult: 7.4, watts: 145, tier: '1080p Ultra', query: 'RTX 5060 8GB' },
+      { id: 'rx9060xt',name: 'AMD RX 9060 XT 16 GB',      sub: 'RDNA 4 · 16 GB VRAM p/ longevidade & 1440p', price: 3390, vram: 16, mult: 8.8, watts: 170, tier: '1440p Alto', query: 'RX 9060 XT 16GB' }
+    ];
+
+    const SSDS = [
+      { id: '500gb', name: 'SSD NVMe 500 GB (Kingston NV3)', sub: 'Igual ao notebook · Cabe ~2 jogos AAA', price: 320, query: 'SSD Kingston NV3 500GB' },
+      { id: '1tb',   name: 'SSD NVMe 1 TB (Kingston NV3)',   sub: 'Recomendado p/ jogos atuais (80–150 GB cada)', price: 580, query: 'SSD Kingston NV3 1TB' }
+    ];
+
+    const RAMS = [
+      { id: '16gb', name: '16 GB DDR4-3200 (2×8 GB)',  sub: 'Mínimo aceitável hoje · Menos que seu notebook', price: 260, query: 'memoria DDR4 16GB 2x8 3200MHz' },
+      { id: '32gb', name: '32 GB DDR4-3200 (2×16 GB)', sub: 'Igual ao notebook · Ideal p/ AAA + dev/Docker', price: 470, query: 'memoria DDR4 32GB 2x16 3200MHz' }
+    ];
+
+    const GAMES = [
+      { name: 'Path of Exile 2', note: 'Pesado em CPU + GPU no endgame', nb: { '1080p_high': 19, '1080p_ultra': 12, '1440p_high': 11 }, base: { none: 26, rx7600: 78, rtx4060: 84, rtx5060: 108, rx9060xt: 122 } },
+      { name: 'Cyberpunk 2077 (Phantom Liberty)', note: 'Benchmark clássico AAA', nb: { '1080p_high': 16, '1080p_ultra': 10, '1440p_high': 9 }, base: { none: 22, rx7600: 72, rtx4060: 80, rtx5060: 105, rx9060xt: 118 } },
+      { name: 'Monster Hunter Wilds', note: 'Exige bastante VRAM e GPU moderna', nb: { '1080p_high': 14, '1080p_ultra': 9, '1440p_high': 8 }, base: { none: 18, rx7600: 62, rtx4060: 68, rtx5060: 92, rx9060xt: 110 } },
+      { name: 'Alan Wake 2 / AAA Unreal 5', note: 'Iluminação pesada · 16 GB VRAM brilha', nb: { '1080p_high': 12, '1080p_ultra': 8, '1440p_high': 7 }, base: { none: 15, rx7600: 54, rtx4060: 62, rtx5060: 84, rx9060xt: 102 } },
+      { name: 'CS2 / Valorant (Tela 120 Hz)', note: 'Competitivo · CPU + Cache L3 fazem diferença', nb: { '1080p_high': 68, '1080p_ultra': 48, '1440p_high': 42 }, base: { none: 95, rx7600: 210, rtx4060: 225, rtx5060: 265, rx9060xt: 280 } }
+    ];
+
+    const PRESETS = {
+      bbb_min:     { cpu: '5600gt', gpu: 'none',     ssd: '500gb', ram: '32gb' },
+      bbb_eq:      { cpu: '5700g',  gpu: 'none',     ssd: '500gb', ram: '32gb' },
+      gamer_entry: { cpu: '5600',   gpu: 'rx7600',   ssd: '1tb',   ram: '32gb' },
+      gamer_sweet: { cpu: '5700x',  gpu: 'rtx5060',  ssd: '1tb',   ram: '32gb' },
+      gamer_vram:  { cpu: '5700x',  gpu: 'rx9060xt', ssd: '1tb',   ram: '32gb' }
+    };
+
+    const state = {
+      cpu: '5700x',
+      gpu: 'rtx5060',
+      ssd: '1tb',
+      ram: '32gb',
+      res: '1080p_high',
+      activePreset: 'gamer_sweet'
+    };
+
+    const brl = (v) => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+
+    function renderOptionGrid(containerId, items, stateKey) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = items.map(item => {
+        const totalItem = item.price + (item.cooler || 0);
+        const selected = state[stateKey] === item.id ? 'selected' : '';
+        return `
+          <button class="opt-card ${selected}" onclick="selectOption('${stateKey}', '${item.id}')">
+            <div class="opt-top">
+              <span class="opt-name">${item.name}</span>
+              <span class="opt-price">${totalItem === 0 ? 'Incluso' : brl(totalItem)}</span>
+            </div>
+            <span class="opt-sub">${item.sub}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectOption(key, value) {
+      state[key] = value;
+      state.activePreset = null;
+      renderAll();
+    }
+
+    function applyPreset(presetKey) {
+      const p = PRESETS[presetKey];
+      state.cpu = p.cpu;
+      state.gpu = p.gpu;
+      state.ssd = p.ssd;
+      state.ram = p.ram;
+      state.activePreset = presetKey;
+      renderAll();
+      document.getElementById('simulador').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function setResolution(res) {
+      state.res = res;
+      document.querySelectorAll('#res-controls .preset-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.res === res);
+      });
+      renderBenchmarks();
+    }
+
+    function getSelected() {
+      return {
+        cpu: CPUS.find(c => c.id === state.cpu),
+        gpu: GPUS.find(g => g.id === state.gpu),
+        ssd: SSDS.find(s => s.id === state.ssd),
+        ram: RAMS.find(r => r.id === state.ram)
+      };
+    }
+
+    function renderAll() {
+      renderOptionGrid('cpu-options', CPUS, 'cpu');
+      renderOptionGrid('gpu-options', GPUS, 'gpu');
+      renderOptionGrid('ssd-options', SSDS, 'ssd');
+      renderOptionGrid('ram-options', RAMS, 'ram');
+
+      document.querySelectorAll('#presets-bar .preset-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.preset === state.activePreset);
+      });
+
+      const { cpu, gpu, ssd, ram } = getSelected();
+      const baseCost = FIXED_PARTS.mobo.price + FIXED_PARTS.psu.price + FIXED_PARTS.case.price;
+      const total = baseCost + cpu.price + (cpu.cooler || 0) + gpu.price + ssd.price + ram.price;
+      const bbbRef = baseCost + 1190 + 320 + 470; // 5700G + 500GB + 32GB = 3280
+      const diff = total - bbbRef;
+
+      // Visual
+      const hasDedicated = gpu.id !== 'none';
+      document.getElementById('summary-img').src = hasDedicated ? 'assets/desktop-gamer.jpg' : 'assets/desktop-bbb.jpg';
+      document.getElementById('gpu-thumb').classList.toggle('visible', hasDedicated);
+
+      // Total & metrics
+      document.getElementById('total-price').textContent = brl(total);
+      document.getElementById('total-delta').textContent =
+        diff === 0 ? 'Igual ao BBB Eq.' : (diff > 0 ? `+${brl(diff)} vs BBB Eq.` : `-${brl(Math.abs(diff))} vs BBB Eq.`);
+
+      const noVideo = !cpu.hasIgpu && !hasDedicated;
+      const watts = 65 + cpu.watts + gpu.watts;
+      document.getElementById('metric-gpu-mult').textContent = noVideo ? 'SEM VÍDEO' : `${gpu.mult.toFixed(1)}×`;
+      document.getElementById('metric-gpu-mult').style.color = noVideo ? 'var(--rose)' : 'var(--emerald)';
+      document.getElementById('metric-watts').textContent = `${watts} W`;
+      document.getElementById('metric-tier').textContent = noVideo ? 'Incompatível' : gpu.tier;
+      document.getElementById('metric-tier').style.color = noVideo ? 'var(--rose)' : 'var(--amber)';
+
+      // Engineering alerts
+      const alerts = [];
+      if (noVideo) {
+        alerts.push({ type: 'error', text: 'ERRO DE COMPATIBILIDADE: Ryzen 5 5600 e Ryzen 7 5700X NÃO possuem vídeo integrado. Escolha uma GPU dedicada ou volte para 5700G / 5600GT.' });
+      }
+      if (cpu.pcie3 && hasDedicated) {
+        alerts.push({ type: 'warn', text: 'PEGADINHA DE CACHE L3: Você combinou CPU com vídeo integrado (16 MB L3 / PCIe 3.0) + GPU dedicada. Troque para Ryzen 5 5600 ou 5700X para ganhar 15–25% mais FPS pelo mesmo preço.' });
+      }
+      if (hasDedicated && ssd.id === '500gb') {
+        alerts.push({ type: 'warn', text: 'ESPAÇO APERTADO: Jogos AAA atuais ocupam 80–150 GB cada. Suba o SSD para 1 TB (+R$ 260) para não sofrer com disco cheio.' });
+      }
+      if (ram.id === '16gb') {
+        alerts.push({ type: 'warn', text: 'DOWNGRADE DE RAM: Seu notebook já tem 32 GB. Manter 32 GB no desktop evita gargalo em multitarefa pesada e jogos novos.' });
+      }
+      if (alerts.length === 0) {
+        alerts.push({
+          type: 'ok',
+          text: hasDedicated
+            ? `BUILD EQUILIBRADA: Zero gargalo crítico. Fonte de 650W trabalha com ${Math.round((1 - watts / 650) * 100)}% de folga elétrica.`
+            : 'BUILD BBB LIMPA: Ótimo custo-benefício equivalente ao notebook. Fonte 650W e placa B550M já prontas para GPU futura.'
+        });
+      }
+
+      document.getElementById('alerts-stack').innerHTML = alerts.map(a =>
+        `<div class="alert-item alert-${a.type}">${a.text}</div>`
+      ).join('');
+
+      renderBenchmarks();
+      renderPartsTable();
+    }
+
+    function renderBenchmarks() {
+      const { cpu, gpu } = getSelected();
+      const noVideo = !cpu.hasIgpu && gpu.id === 'none';
+      document.getElementById('bench-build-label').textContent = `${cpu.name} + ${gpu.name}`;
+
+      const resFactor = { '1080p_high': 1.0, '1080p_ultra': 0.78, '1440p_high': 0.72 }[state.res];
+      // Penalty if 8GB VRAM in 1440p/Ultra on heavy games, and CPU cache bonus/penalty
+      const cpuFactor = cpu.pcie3 && gpu.id !== 'none' ? 0.86 : (cpu.id === '5700x' ? 1.04 : (cpu.id === '5600gt' ? 0.90 : 1.0));
+
+      const html = GAMES.map(g => {
+        const nbFps = g.nb[state.res];
+        let buildFps = 0;
+        if (!noVideo) {
+          let raw = g.base[gpu.id] * resFactor * cpuFactor;
+          if (gpu.vram === 8 && state.res !== '1080p_high' && g.name.includes('Alan Wake')) raw *= 0.85;
+          buildFps = Math.max(10, Math.round(raw));
+        }
+
+        const maxScale = g.name.includes('CS2') ? 300 : 140;
+        const nbPct = Math.min(100, Math.max(8, (nbFps / maxScale) * 100));
+        const buildPct = noVideo ? 10 : Math.min(100, Math.max(8, (buildFps / maxScale) * 100));
+        const buildClass = noVideo ? 'dead' : (buildFps < 45 ? 'low' : '');
+
+        return `
+          <div class="game-row">
+            <div class="game-meta">
+              <span class="game-title">${g.name}</span>
+              <span class="game-note">${g.note}</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-notebook" style="width: ${nbPct}%;">${nbFps} FPS · Notebook</div>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-build ${buildClass}" style="width: ${buildPct}%;">
+                ${noVideo ? '0 FPS · Sem saída de vídeo' : `${buildFps} FPS · Sua Build`}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('benchmark-bars').innerHTML = html;
+    }
+
+    function shopLinksHtml(query) {
+      if (!query) return '<span style="color:var(--dim);font-family:var(--font-mono);font-size:0.75rem;">—</span>';
+      const q = encodeURIComponent(query);
+      return `
+        <div class="shop-links">
+          <a href="https://www.kabum.com.br/busca/${q}" target="_blank" rel="noopener">KaBuM!</a>
+          <a href="https://www.pichau.com.br/search?q=${q}" target="_blank" rel="noopener">Pichau</a>
+          <a href="https://www.terabyteshop.com.br/busca?str=${q}" target="_blank" rel="noopener">Terabyte</a>
+        </div>
+      `;
+    }
+
+    function renderPartsTable() {
+      const { cpu, gpu, ssd, ram } = getSelected();
+      const rows = [
+        { cat: 'CPU', name: cpu.name.replace(' + AG400', ''), note: cpu.sub, price: cpu.price, query: cpu.query },
+        ...(cpu.cooler ? [{ cat: 'Cooler', name: 'Air Cooler DeepCool AG400', note: 'Obrigatório no 5700X (sem cooler box)', price: cpu.cooler, query: 'DeepCool AG400' }] : []),
+        { cat: 'Placa-mãe', name: FIXED_PARTS.mobo.name, note: FIXED_PARTS.mobo.note, price: FIXED_PARTS.mobo.price, query: FIXED_PARTS.mobo.query },
+        { cat: 'GPU', name: gpu.name, note: gpu.sub, price: gpu.price, query: gpu.query },
+        { cat: 'RAM', name: ram.name, note: ram.sub, price: ram.price, query: ram.query },
+        { cat: 'SSD', name: ssd.name, note: ssd.sub, price: ssd.price, query: ssd.query },
+        { cat: 'Fonte', name: FIXED_PARTS.psu.name, note: FIXED_PARTS.psu.note, price: FIXED_PARTS.psu.price, query: FIXED_PARTS.psu.query },
+        { cat: 'Gabinete', name: FIXED_PARTS.case.name, note: FIXED_PARTS.case.note, price: FIXED_PARTS.case.price, query: FIXED_PARTS.case.query }
+      ];
+
+      const total = rows.reduce((acc, r) => acc + r.price, 0);
+
+      document.getElementById('parts-tbody').innerHTML = rows.map(r => `
+        <tr>
+          <td style="font-family:var(--font-mono);color:var(--muted);">${r.cat}</td>
+          <td><strong>${r.name}</strong></td>
+          <td style="color:var(--muted);">${r.note}</td>
+          <td class="price-cell">${r.price === 0 ? 'R$ 0' : brl(r.price)}</td>
+          <td>${shopLinksHtml(r.query)}</td>
+        </tr>
+      `).join('') + `
+        <tr style="background:var(--surface-2);">
+          <td colspan="3" style="font-family:var(--font-display);font-weight:700;font-size:1rem;">TOTAL ESTIMADO NO PIX</td>
+          <td class="price-cell" style="font-size:1.1rem;">${brl(total)}</td>
+          <td style="font-family:var(--font-mono);font-size:0.74rem;color:var(--muted);">Sem monitor/periféricos</td>
+        </tr>
+      `;
+    }
+
+    function copyBuildSummary() {
+      const { cpu, gpu, ssd, ram } = getSelected();
+      const baseCost = FIXED_PARTS.mobo.price + FIXED_PARTS.psu.price + FIXED_PARTS.case.price;
+      const total = baseCost + cpu.price + (cpu.cooler || 0) + gpu.price + ssd.price + ram.price;
+      const text = [
+        `ORÇAMENTO PC DE MESA BBB / GAMER (PIX 2026)`,
+        `• CPU: ${cpu.name} (${brl(cpu.price + (cpu.cooler || 0))})`,
+        `• Placa-mãe: ${FIXED_PARTS.mobo.name} (${brl(FIXED_PARTS.mobo.price)})`,
+        `• GPU: ${gpu.name} (${brl(gpu.price)})`,
+        `• RAM: ${ram.name} (${brl(ram.price)})`,
+        `• SSD: ${ssd.name} (${brl(ssd.price)})`,
+        `• Fonte: ${FIXED_PARTS.psu.name} (${brl(FIXED_PARTS.psu.price)})`,
+        `• Gabinete: ${FIXED_PARTS.case.name} (${brl(FIXED_PARTS.case.price)})`,
+        `----------------------------------------`,
+        `TOTAL ESTIMADO (PIX): ${brl(total)}`
+      ].join('\n');
+
+      navigator.clipboard.writeText(text).then(() => {
+        const t = document.getElementById('toast');
+        t.classList.add('show');
+        setTimeout(() => t.classList.remove('show'), 2600);
+      });
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
